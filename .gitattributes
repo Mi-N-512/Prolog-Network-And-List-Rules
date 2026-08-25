@@ -1,3 +1,2 @@
-*.pl linguist-language=Prolog
+*.pl linguist-detectable=true linguist-language=Prolog
 README.md linguist-documentation
-
